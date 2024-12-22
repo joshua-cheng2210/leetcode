@@ -90,4 +90,5 @@
 #         return result
 
 # note:
-# you are given 2 arrays, it is at least O(n) iff you don't have to compare both arrays with each other
+# - you are given 2 arrays, it is at least O(n) iff you don't have to compare both arrays with each other
+# - take note of this O(n^2) sliding window question and how it iterate. (this is the first O(n^2) sliding winddow - q30)
