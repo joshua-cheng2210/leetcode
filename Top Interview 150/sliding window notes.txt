@@ -5,3 +5,4 @@ Sliding Window notes
 # - you need to realize when you need to use teh sliding window method
 # - you are given 2 arrays, it is at least O(n) iff you don't have to compare both arrays with each other
 # - take note of this O(n^2) sliding window question and how it iterate. (this is the first O(n^2) sliding winddow - q30)
+# # - 1) reiterate what you understand about the question 2) ask as many clarifying questions as possible 3) think of as many test cases example as possible and try to think about edge cases
