@@ -19,14 +19,14 @@ class Solution:
             index += 1
 
         print("="*20)
-        
+
         # output
         output = []
         output.append(backwards[-2])
         print(output)
         index = 1
-        while index < len(nums) - 1: # index = 1,2,..., len(nums) - 1
-            output.append(forward[index-1] * backwards[index+1])
+        while index < len(nums) - 1: # index = 1,2,..., len(nums) - 2
+            output.append(forward[index-1] * backwards[len(nums)-index-2]) # backwards is built from the end of nums
             index += 1
             print(output)
 
@@ -34,4 +34,8 @@ class Solution:
         print(output)
         return output
 
-        
+
+test1=[1,2,4,6]
+Solution().productExceptSelf(test1)
+
+answer1 = [48,24,12,8]
